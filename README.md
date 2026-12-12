@@ -80,7 +80,11 @@ Credentials are not stored in the repo. They are added under **Settings > Secret
 
 **Pipeline run (test and build-and-push both passed)**
 
-![Actions success](screenshots/01-actions-success.png)
+**Pipeline run (test and build-and-push both passed)**
+
+![Actions success 1](screenshots/01a-actions-success.png)
+
+![Actions success 2](screenshots/01b-actions-success.png)
 
 **Docker build and push step**
 
@@ -95,4 +99,4 @@ Credentials are not stored in the repo. They are added under **Settings > Secret
 - The Dockerfile copies `package*.json` first and installs dependencies before copying the source, so Docker can reuse the cached layer when only the code changes.
 - `npm ci --omit=dev` keeps Jest and Supertest out of the final image.
 - The container runs as the non-root `node` user.
-- Tagging with the commit SHA makes it easy to trace an image back to the code that produced it.
+- Tagging with the commit SHA makes it easy to trace an image back to the code that produced it.![alt text](image.png)
